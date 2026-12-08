@@ -28,13 +28,14 @@
 <h1 style="font-family:'Source Serif 4',Georgia,serif;font-size:2.4rem;letter-spacing:-0.02em;line-height:1.08">
     What is here, where it came from, and what is missing</h1>
 <p style="font-size:var(--text-base);color:var(--ink-2);max-width:84ch">
-    Nothing on this site is typed in by hand. Every number is parsed from an official document that
-    is archived before it is read, and each one has to pass its checks before a page is allowed to
-    show it. The gaps are listed here too, because a number you cannot audit is worth less than one
+    The tables and charts on this site are computed, not typed: every number in them is parsed from an
+    official document that is archived before it is read, and has to pass its checks before a page is
+    allowed to show it. The study write-ups are prose that quotes those numbers as they stood on the
+    date given on the studies page. The gaps are listed here too, because a number you cannot audit is worth less than one
     you can.
   </p>
 <p class="vb-caption" style="margin-left:0">
-    Measured by <code>huskerstats vb-validate</code> at commit <code>606c90f</code>, with 5 uncommitted input(s).
+    Measured by <code>huskerstats vb-validate</code> at commit <code>2a6c92f</code>, with 38 uncommitted input(s).
     Every hard invariant held.
   </p>
 </div>
@@ -339,7 +340,7 @@
 <span class="badge badge-W">pass</span>
 </td>
 <td>
-              96 human judgments recorded as corrections (96 applied, 0 disputed and reported, 0 superseded): 48 opponent names, 18 trust, 23 roles, 3 jerseys, 1 identities
+              99 human judgments recorded as corrections (99 applied, 0 disputed and reported, 0 superseded): 48 opponent names, 18 trust, 23 roles, 3 jerseys, 1 identities
             </td>
 </tr>
 <tr id="check-statcrew_corpus">
@@ -357,7 +358,7 @@
 <span class="badge badge-W">pass</span>
 </td>
 <td>
-              5 analysis exports fresh and consistent: leverage on 86271 rallies, serving on 47679 serves, 2 of 4 opponent-adjusted metrics survive their checks, 341 era-adjusted player-seasons
+              5 analysis exports fresh and consistent: leverage on 86271 rallies, serving on 47679 serves, 1 of 4 opponent-adjusted metrics survive their checks, 341 era-adjusted player-seasons
             </td>
 </tr>
 <tr id="check-node_graph">
@@ -448,7 +449,7 @@
 <tr>
 <td style="max-width: 26ch">how much of the rally after a landed serve does the server deserve?</td>
 <td><code>serving.json</code></td>
-<td style="max-width: 70ch">the rally's touches are not recorded, so the server's share of it cannot be separated from the passer's, the setter's and the hitter's. This module measures whether the conversion depends on who served (it does not, measurably) and refuses to split the credit that is left.</td>
+<td style="max-width: 70ch">the rally's touches are not recorded, so the server's share of it cannot be separated from the passer's, the setter's and the hitter's. This module measures whether the conversion depends on who served (a little, over 26 seasons) and refuses to split the credit that is left.</td>
 </tr>
 <tr>
 <td style="max-width: 26ch">a career table for the 2016 Rolfzen serves</td>
@@ -458,7 +459,7 @@
 <tr>
 <td style="max-width: 26ch">serve numbers for the seasons and matches with no play-by-play</td>
 <td><code>serving.json</code></td>
-<td style="max-width: 70ch">this study can only use the 148 matches that have a rally record at all. The official season reports in season_totals.json carry each player's season SA and SE back to 2000 and would extend the ace and error halves of this table - but they carry no rally, so the conversion, the point-scoring rate and therefore the expected value cannot be built from them. Joining the two is a separate job and is not done here.</td>
+<td style="max-width: 70ch">this study can only use the matches that have a rally record at all. The official season reports in season_totals.json carry each player's season SA and SE back to 2000 and would extend the ace and error halves of this table - but they carry no rally, so the conversion, the point-scoring rate and therefore the expected value cannot be built from them. Joining the two is a separate job and is not done here.</td>
 </tr>
 <tr>
 <td style="max-width: 26ch">strength of schedule against the rest of the country</td>
@@ -488,7 +489,7 @@
 <tr>
 <td style="max-width: 26ch">does a timeout stop a run?</td>
 <td><code>runs.json</code></td>
-<td style="max-width: 70ch">a timeout has no place in the rally sequence here. The Sidearm export keeps 571 timeout lines, but in a flat per-set 'other_lines' list with no score and no position among the rallies, and only for 56 of 146 pages; the huskers.com and StatCrew parsers keep none at all. Placing a timeout between two rallies is a parser change on all three sources, not something this record can be asked for.</td>
+<td style="max-width: 70ch">a timeout has no place in the rally sequence here. The Sidearm export keeps 571 timeout lines, but in a flat per-set 'other_lines' list with no score and no position among the rallies, and only for 56 of 146 pages. The huskers.com and StatCrew logs do place them, and the bench study answers the question from those (bench_stats.json, the Substitutions and timeouts page): no measurable effect.</td>
 </tr>
 <tr>
 <td style="max-width: 26ch">what made a run happen - serving pressure, passing, blocking, the opponent falling apart?</td>
@@ -503,7 +504,7 @@
 <tr>
 <td style="max-width: 26ch">set length — refused</td>
 <td><code>era_adjusted.json</code></td>
-<td style="max-width: 70ch">rallies per set cannot be measured for 1975-1999: no season report for those years is parsed, and no play-by-play on disk starts before 2016.  The side-out figure here is 2000's alone.</td>
+<td style="max-width: 70ch">rallies per set cannot be measured for 1975-1999: no season report for those years is parsed, and no play-by-play on disk starts before 2000.  The side-out figure here is 2000's alone.</td>
 </tr>
 <tr>
 <td style="max-width: 26ch">cannot be compared — refusal</td>
@@ -515,8 +516,8 @@
 </div>
 <p class="sec-hd" id="corrections">Human judgments, written down</p>
 <p class="vb-caption" style="margin-left:0">
-  96 corrections stand in <code>data/corrections</code>
-  (96 applied, 0 disputed and
+  99 corrections stand in <code>data/corrections</code>
+  (99 applied, 0 disputed and
   reported but not applied, 0 superseded by a later line).
   A correction is a judgment the documents cannot make on their own - a misprinted jersey, two spellings
   that are one person, a team block kept when the other block's totals do not add up - recorded as data
@@ -1212,6 +1213,33 @@
 <td style="max-width: 70ch">the presto pbp lineup reading names her the libero for 3 set(s), but her own line (SP 3, K 11, E 1, TA 14, A 0, DIG 0, BS 0, BA 4) is not one a libero could have: a libero may not block, and this line has 0 block solo(s) and 4 block assist(s). The claim is a surname collision across the net: Indiana's libero is its own #5 Audrey Jackson (Indiana's lineup line, 'libero 5 Jackson, Audrey', and every 'Libero In: 5 Jackson, Audrey (L)' line), and Nebraska's libero in this match is #10 Olivia Mauch
           <br/><span class="muted" style="font-size:var(--text-xs)">commit:94ff453 huskerstats/analytics/player_timeline.py libero_refusal · commit:03cded3 the 2026-11-25 vb-latest catch-up that brought the match in · data/pbp_merged/2026-11-22_vs_indiana.txt:37 · data/pbp_merged/2026-11-22_vs_indiana.txt:59 · data/pbp_merged/2026-11-22_vs_indiana.txt:60 · data/reports/player_timeline.json: rejected_libero_claims 2026-11-22_vs_indiana.txt 'Jackson, Andi'</span></td>
 </tr>
+<tr class="" id="corr-0097">
+<td><code>corr-0097</code></td>
+<td>value override</td>
+<td><span class="badge badge-W">certain</span></td>
+<td style="max-width: 24ch"><span class="muted">Match</span><br/>match 2008-12-13_vs_washington, field schedule_tournament</td>
+<td style="max-width: 20ch">value NCAA Pacific Regional<br/><span class="muted">was value None</span></td>
+<td style="max-width: 70ch">the huskers.com schedule page puts this match outside its tournament block, so it was counted as the regular season; it is the 2008 regional final in Seattle, the night after the regional semifinal against Michigan (2008-12-12, printed NCAA Pacific Regional) and five days before the national semifinal. With the three labels filled, Nebraska's NCAA tournament record adds up to 139-39, the figure the school prints
+          <br/><span class="muted" style="font-size:var(--text-xs)">data/pbp_merged/2008-12-13_vs_washington.txt · commit:2a6c92f data/reports/schedule_history.json: the 2008-12-13 row prints no tournament, its neighbours do · https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional: 139-39 all-time in the NCAA Tournament</span></td>
+</tr>
+<tr class="" id="corr-0098">
+<td><code>corr-0098</code></td>
+<td>value override</td>
+<td><span class="badge badge-W">certain</span></td>
+<td style="max-width: 24ch"><span class="muted">Match</span><br/>match 2017-12-16_vs_florida, field schedule_tournament</td>
+<td style="max-width: 20ch">value NCAA Championship Round<br/><span class="muted">was value None</span></td>
+<td style="max-width: 70ch">the huskers.com schedule page puts this match outside its tournament block, so it was counted as the regular season; it is the 2017 national championship match in Kansas City, two nights after the national semifinal against Penn State (2017-12-14, printed NCAA Championship Round) in the same arena. With the three labels filled, Nebraska's NCAA tournament record adds up to 139-39, the figure the school prints
+          <br/><span class="muted" style="font-size:var(--text-xs)">data/pbp_merged/2017-12-16_vs_florida.txt · commit:2a6c92f data/reports/schedule_history.json: the 2017-12-16 row prints no tournament, its neighbours do · https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional: 139-39 all-time in the NCAA Tournament</span></td>
+</tr>
+<tr class="" id="corr-0099">
+<td><code>corr-0099</code></td>
+<td>value override</td>
+<td><span class="badge badge-W">certain</span></td>
+<td style="max-width: 24ch"><span class="muted">Match</span><br/>match 2021-12-04_vs_florida-state, field schedule_tournament</td>
+<td style="max-width: 20ch">value NCAA First &amp; Second Rounds<br/><span class="muted">was value None</span></td>
+<td style="max-width: 70ch">the huskers.com schedule page puts this match outside its tournament block, so it was counted as the regular season; it is the 2021 NCAA second round in Lincoln, the night after the first round against Campbell (2021-12-03, printed NCAA First &amp; Second Rounds). With the three labels filled, Nebraska's NCAA tournament record adds up to 139-39, the figure the school prints
+          <br/><span class="muted" style="font-size:var(--text-xs)">data/pbp_merged/2021-12-04_vs_florida-state.txt · commit:2a6c92f data/reports/schedule_history.json: the 2021-12-04 row prints no tournament, its neighbours do · https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional: 139-39 all-time in the NCAA Tournament</span></td>
+</tr>
 <tr class="" id="corr-0048">
 <td><code>corr-0048</code></td>
 <td>trust override</td>
@@ -1484,7 +1512,7 @@
     Every number above is read out of a file in this repository, and every file is
     re-derived and re-checked by <code>huskerstats vb-validate</code>, which wrote
     <code>data/reports/coverage.json</code> at commit
-    <code>606c90f</code>. Hover a file to read its checks.
+    <code>2a6c92f</code>. Hover a file to read its checks.
   </p>
 <div class="lineage-list">
 <span class="lineage-src" title="data/reports/coverage.json 
@@ -1545,7 +1573,7 @@ side-out and point-scoring rates from the rally logs
 </div>
 </section>
 </main>
-<footer><small>Unofficial and fan-built; not affiliated with the University of Nebraska-Lincoln or Nebraska Athletics. Computed from official box scores and play-by-play; no box score or play-by-play is redistributed here. Built by one fan with help from an AI model (Anthropic's Claude), which wrote much of the code and the prose. The numbers are not written by the model: code computes them from the box scores and play-by-play, and automated checks stop the build if they do not add up.</small></footer>
+<footer><small>Unofficial and fan-built; not affiliated with the University of Nebraska-Lincoln or Nebraska Athletics. Computed from official box scores and play-by-play; no box score or play-by-play is redistributed here. Built by one fan with help from an AI model (Anthropic's Claude), which wrote much of the code and the prose. The numbers are not written by the model: code computes them from the box scores and play-by-play, and automated checks stop the build if they do not add up. The study write-ups are prose that quotes those numbers as they stood on the date given there.</small></footer>
 <script>
       /* Tiny table-sort — no dependencies */
       function sortTable(th) {

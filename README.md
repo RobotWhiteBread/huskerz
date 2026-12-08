@@ -15,7 +15,7 @@ play-by-play, and automated checks stop the build if they do not add up.
   record, and much of the writing. Commits it helped write carry a `Co-Authored-By` line.
 
 This repository holds the published page only (`index.html`). It is generated from a private
-analysis pipeline; no box score, play-by-play log or data file is redistributed here. Every number
-on the page carries its count, and every rate its interval.
+analysis pipeline; no box score, play-by-play log or data file is redistributed here. The main
+rates come with their counts, and the study results with a 95% interval.
 
-Built 2026-12-06 from 86,415 rallies of 26 seasons (2001-2026).
+Built 2026-12-07 from 86,415 rallies of 26 seasons (2001-2026).
