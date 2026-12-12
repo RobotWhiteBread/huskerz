@@ -31,6 +31,14 @@
   nav.featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 22px 0 6px; }
   nav.featured a { background: #D00000; color: #fff; padding: 16px 18px; text-decoration: none; font-weight: 700; font-size: 20px; }
   nav.featured a small { display: block; font-weight: 600; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .9; margin-bottom: 4px; }
+  @media (min-width: 1000px) {
+    main { max-width: 1180px; padding-left: 32px; padding-right: 32px; }
+    header.lede, main > header { max-width: 860px; }
+    .menu-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 28px; align-items: start; }
+    .menu-grid nav.reports { flex-direction: column; flex-wrap: nowrap; }
+    .prose { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 56px; align-items: start; }
+    .prose section:empty { display: none; } .prose section > h2:first-child { margin-top: 18px; }
+  }
   p.menu-group { margin: 18px 0 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #666); font-weight: 700; }
   nav.reports { margin: 6px 0 4px; }
   nav.reports a:hover { border-color: var(--accent); }
@@ -80,15 +88,19 @@
 </header>
 
 <nav class="featured" aria-label="Featured">
-<a href="playoffs/index.html"><small>The path and the next opponent</small>NCAA tournament</a><a href="universe/index.html"><small>Pick a number, tap a season</small>The universe</a><a href="banners/index.html"><small>Titles and All-Americans</small>Banners</a></nav><p class="menu-group">Latest match</p>
+<a href="playoffs/index.html"><small>The path and the next opponent</small>NCAA tournament</a><a href="universe/index.html"><small>Pick a number, tap a season</small>The universe</a><a href="banners/index.html"><small>Titles and All-Americans</small>Banners</a></nav><div class="menu-grid">
+<div><p class="menu-group">Latest match</p>
 <nav class="reports" aria-label="Latest match">
-<a href="playoffs/index.html">NCAA tournament</a><a href="highlight/index.html">Match highlight</a><a href="momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a></nav><p class="menu-group">This season</p>
+<a href="playoffs/index.html">NCAA tournament</a><a href="highlight/index.html">Match highlight</a><a href="momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a></nav></div><div><p class="menu-group">This season</p>
 <nav class="reports" aria-label="This season">
-<a href="season/index.html">Season</a><a href="standout/index.html">What makes this team different</a><a href="context/index.html">In context</a><a href="games/index.html">Game by game</a><a href="bench/season/2026/index.html">Bench</a></nav><p class="menu-group">All time</p>
+<a href="season/index.html">Season</a><a href="standout/index.html">What makes this team different</a><a href="context/index.html">In context</a><a href="games/index.html">Game by game</a><a href="bench/season/2026/index.html">Bench</a></nav></div><div><p class="menu-group">All time</p>
 <nav class="reports" aria-label="All time">
-<a href="universe/index.html">The universe</a><a href="banners/index.html">Banners</a><a href="matchups/index.html">Matchups</a><a href="history/index.html">History</a><a href="analyses/index.html">Studies</a><a href="bench/subs/index.html">Substitutions and timeouts</a></nav><p class="menu-group">About</p>
+<a href="universe/index.html">The universe</a><a href="banners/index.html">Banners</a><a href="matchups/index.html">Matchups</a><a href="history/index.html">History</a><a href="analyses/index.html">Studies</a><a href="bench/subs/index.html">Substitutions and timeouts</a></nav></div><div><p class="menu-group">About</p>
 <nav class="reports" aria-label="About">
-<a href="rotations/index.html">Rotations explained</a><a href="coverage/index.html">Coverage</a></nav>
+<a href="rotations/index.html">Rotations explained</a><a href="coverage/index.html">Coverage</a></nav></div></div>
+
+<div class="prose">
+<section>
 <h2>2026 so far</h2>
 <div class="stat-row">
   <div class="stat"><b>34&ndash;0</b><span>record through 2026-12-11; 2 more wins in a shortened preseason format do not count</span></div>
@@ -123,6 +135,7 @@
     sides out), not from a fixed lineup slot. Point-scoring is the share of Nebraska's own serves it wins.</p>
 </div>
 
+</section><section>
 <h2>Momentum: scoring runs aren't what they look like</h2>
 <p>After winning three rallies in a row, Nebraska wins the next one 49.5% of the time, <em>less</em>
   than its 55.8% on all 86,587 rallies. That isn't a cold streak. The team that wins a rally serves the
@@ -139,6 +152,7 @@
     hands over the serve, which breaks runs up.</p>
 </div>
 
+</section><section>
 <h2>Serving harder doesn't pay</h2>
 <p>Over 47,771 Nebraska serves in 26 seasons, 5.2% were aces and 8.2%
   errors. When a serve lands and isn't an ace, Nebraska still wins the rally 48.8% of the time, so a
@@ -151,6 +165,7 @@
   missed and never aced, the serving as a whole is worth -0.013 points a serve,
   about -633 points over 26 seasons.</p>
 
+</section><section>
 <h2>How the game changed</h2>
 <p>Rally scoring arrived in 2001 and the 25-point set in 2008, but the set only changed length once.</p><div class="tbl"><table>
   <thead><tr><th>Seasons</th><th>Scoring</th><th>Points per set</th><th>Rallies per set</th></tr></thead>
@@ -174,6 +189,7 @@
 <div class="card"><svg viewBox="0 0 640 250" role="img" aria-labelledby="pace-title" class="chart"><title id="pace-title">Rallies per minute by season, with 95% intervals</title><line x1="46" x2="628" y1="216.0" y2="216.0" class="grid"/><text x="40" y="220.0" class="tick" text-anchor="end">1.3</text><line x1="46" x2="628" y1="175.6" y2="175.6" class="grid"/><text x="40" y="179.6" class="tick" text-anchor="end">1.4</text><line x1="46" x2="628" y1="135.2" y2="135.2" class="grid"/><text x="40" y="139.2" class="tick" text-anchor="end">1.5</text><line x1="46" x2="628" y1="94.8" y2="94.8" class="grid"/><text x="40" y="98.8" class="tick" text-anchor="end">1.6</text><line x1="46" x2="628" y1="54.4" y2="54.4" class="grid"/><text x="40" y="58.4" class="tick" text-anchor="end">1.7</text><line x1="46" x2="628" y1="14.0" y2="14.0" class="grid"/><text x="40" y="18.0" class="tick" text-anchor="end">1.8</text><text x="46.0" y="234" class="tick" text-anchor="middle">2000</text><text x="157.9" y="234" class="tick" text-anchor="middle">2005</text><text x="269.8" y="234" class="tick" text-anchor="middle">2010</text><text x="381.8" y="234" class="tick" text-anchor="middle">2015</text><text x="493.7" y="234" class="tick" text-anchor="middle">2020</text><text x="605.6" y="234" class="tick" text-anchor="middle">2025</text><line x1="46.0" x2="46.0" y1="83.1" y2="16.4" class="whisker"/><circle cx="46.0" cy="45.5" r="3.5" class="dot"><title>2000: 1.72 rallies a minute over 22 matches</title></circle><line x1="68.4" x2="68.4" y1="78.2" y2="36.2" class="whisker"/><circle cx="68.4" cy="58.0" r="3.5" class="dot"><title>2001: 1.69 rallies a minute over 23 matches</title></circle><line x1="90.8" x2="90.8" y1="47.9" y2="16.4" class="whisker"/><circle cx="90.8" cy="32.2" r="3.5" class="dot"><title>2002: 1.75 rallies a minute over 13 matches</title></circle><line x1="113.2" x2="113.2" y1="71.4" y2="30.6" class="whisker"/><circle cx="113.2" cy="50.4" r="3.5" class="dot"><title>2003: 1.71 rallies a minute over 23 matches</title></circle><line x1="135.5" x2="135.5" y1="55.2" y2="23.3" class="whisker"/><circle cx="135.5" cy="39.9" r="3.5" class="dot"><title>2004: 1.74 rallies a minute over 25 matches</title></circle><line x1="157.9" x2="157.9" y1="56.8" y2="33.8" class="whisker"/><circle cx="157.9" cy="45.5" r="3.5" class="dot"><title>2005: 1.72 rallies a minute over 30 matches</title></circle><line x1="180.3" x2="180.3" y1="46.7" y2="24.9" class="whisker"/><circle cx="180.3" cy="36.2" r="3.5" class="dot"><title>2006: 1.75 rallies a minute over 31 matches</title></circle><line x1="202.7" x2="202.7" y1="60.5" y2="35.4" class="whisker"/><circle cx="202.7" cy="47.5" r="3.5" class="dot"><title>2007: 1.72 rallies a minute over 29 matches</title></circle><line x1="225.1" x2="225.1" y1="107.7" y2="84.3" class="whisker"/><circle cx="225.1" cy="96.0" r="3.5" class="dot"><title>2008: 1.60 rallies a minute over 33 matches</title></circle><line x1="247.5" x2="247.5" y1="118.6" y2="96.0" class="whisker"/><circle cx="247.5" cy="107.3" r="3.5" class="dot"><title>2009: 1.57 rallies a minute over 33 matches</title></circle><line x1="269.8" x2="269.8" y1="130.8" y2="106.5" class="whisker"/><circle cx="269.8" cy="118.6" r="3.5" class="dot"><title>2010: 1.54 rallies a minute over 31 matches</title></circle><line x1="292.2" x2="292.2" y1="165.9" y2="104.5" class="whisker"/><circle cx="292.2" cy="142.5" r="3.5" class="dot"><title>2011: 1.48 rallies a minute over 27 matches</title></circle><line x1="314.6" x2="314.6" y1="159.4" y2="139.2" class="whisker"/><circle cx="314.6" cy="149.3" r="3.5" class="dot"><title>2012: 1.47 rallies a minute over 32 matches</title></circle><line x1="337.0" x2="337.0" y1="162.3" y2="138.8" class="whisker"/><circle cx="337.0" cy="150.6" r="3.5" class="dot"><title>2013: 1.46 rallies a minute over 31 matches</title></circle><line x1="359.4" x2="359.4" y1="160.2" y2="138.8" class="whisker"/><circle cx="359.4" cy="149.3" r="3.5" class="dot"><title>2014: 1.47 rallies a minute over 32 matches</title></circle><line x1="381.8" x2="381.8" y1="182.5" y2="161.9" class="whisker"/><circle cx="381.8" cy="172.0" r="3.5" class="dot"><title>2015: 1.41 rallies a minute over 34 matches</title></circle><line x1="404.2" x2="404.2" y1="209.9" y2="182.1" class="whisker"/><circle cx="404.2" cy="196.6" r="3.5" class="dot"><title>2016: 1.35 rallies a minute over 9 matches</title></circle><line x1="426.5" x2="426.5" y1="196.6" y2="148.5" class="whisker"/><circle cx="426.5" cy="172.4" r="3.5" class="dot"><title>2017: 1.41 rallies a minute over 10 matches</title></circle><line x1="448.9" x2="448.9" y1="196.2" y2="156.6" class="whisker"/><circle cx="448.9" cy="176.4" r="3.5" class="dot"><title>2018: 1.40 rallies a minute over 13 matches</title></circle><line x1="560.8" x2="560.8" y1="204.7" y2="56.8" class="whisker"/><circle cx="560.8" cy="149.7" r="3.5" class="dot"><title>2023: 1.46 rallies a minute over 14 matches</title></circle><line x1="583.2" x2="583.2" y1="214.0" y2="179.2" class="whisker"/><circle cx="583.2" cy="196.6" r="3.5" class="dot"><title>2024: 1.35 rallies a minute over 13 matches</title></circle><line x1="605.6" x2="605.6" y1="168.3" y2="130.8" class="whisker"/><circle cx="605.6" cy="149.7" r="3.5" class="dot"><title>2025: 1.46 rallies a minute over 12 matches</title></circle><line x1="628.0" x2="628.0" y1="176.0" y2="151.0" class="whisker"/><circle cx="628.0" cy="163.1" r="3.5" class="dot"><title>2026: 1.43 rallies a minute over 35 matches</title></circle><polyline points="46.0,45.5 68.4,58.0 90.8,32.2 113.2,50.4 135.5,39.9 157.9,45.5 180.3,36.2 202.7,47.5 225.1,96.0 247.5,107.3 269.8,118.6 292.2,142.5 314.6,149.3 337.0,150.6 359.4,149.3 381.8,172.0 404.2,196.6 426.5,172.4 448.9,176.4" class="line"/><polyline points="560.8,149.7 583.2,196.6 605.6,149.7 628.0,163.1" class="line"/></svg>
   <p class="cap">Seasons without a figure are seasons whose box scores print no match duration.</p></div>
 
+</section><section>
 <h2>On the bench</h2>
 <p><strong>When does Nebraska substitute?</strong> In the 110 sets of Busboom Kelly 2025-2026 whose substitutions the record lets
   us read, Nebraska made 466 substitutions. 287 were planned rotation swaps (the same specialist
@@ -190,6 +206,7 @@ None of 7 possible triggers the record can see (a player's own errors just
   expected from the same situations without a timeout (p = 0.55). Opponents' 2,326 timeouts
   made no measurable difference either (p = 0.97).</p>
 
+</section><section>
 <h2>What this record can't show</h2>
 <ul class="limits">
   <li>Each rally is printed as the one action that ended it: a kill, an error, an ace, a block. Passes, sets, digs and
@@ -198,6 +215,7 @@ None of 7 possible triggers the record can see (a player's own errors just
   <li>Rates on small samples come with wide intervals; read the interval, not just the number.</li>
 </ul>
 
+</section><section>
 <h2>How the data is checked</h2>
 <p>Nothing counts until it passes its checks, and the build stops if any check fails.</p>
 <ul>
@@ -228,6 +246,7 @@ None of 7 possible triggers the record can see (a player's own errors just
   reviewed by the one person who runs it. No number on the page comes from the model: each is computed by that code
   from the records above, and the tests compare the page's headline numbers with the files they come from.</p>
 
+</section><section>
 <h2>Contributors</h2>
 <ul>
   <li><strong>RobotWhiteBread</strong> (<a href="https://github.com/RobotWhiteBread">GitHub</a>): the idea, the
@@ -242,6 +261,7 @@ None of 7 possible triggers the record can see (a player's own errors just
   <p>Built 2026-12-12 from analysis version 65d281b. Unofficial and
     not affiliated with the University of Nebraska&ndash;Lincoln, Nebraska Athletics or any school named here.</p>
 </footer>
+</section></div>
 </main>
 </body>
 </html>
