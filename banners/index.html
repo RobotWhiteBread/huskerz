@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Banners · HuskerStats</title>
+
+
+
+<link href="../assets/tokens.css" rel="stylesheet"/>
+<link href="../assets/app.css" rel="stylesheet"/>
+<link href="../assets/analyses.css" rel="stylesheet"/>
+<script src="../assets/plotly.min.js"></script>
+</head>
+<body>
+<header>
+<div class="masthead-rule"></div>
+<nav>
+<a class="brand" href="../index.html">HuskerStats</a>
+<div class="nav-sections"><style>.nav-group{position:relative}.nav-group summary{cursor:pointer;list-style:none;font-weight:600;padding:6px 2px}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary::after{content:' \25BE';font-size:.8em}.nav-group summary.here{border-bottom:2px solid var(--scarlet,#D00000)}.nav-drop{position:absolute;z-index:30;left:0;top:100%;min-width:230px;background:var(--surface,#fff);border:1px solid var(--rule,#e5dfd4);padding:8px 14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 6px 18px rgba(0,0,0,.12)}</style><details class="nav-group"><summary>Latest match</summary><div class="nav-drop"><a class="nav-link" href="../playoffs/index.html">NCAA tournament</a><a class="nav-link" href="../highlight/index.html">Match highlight</a><a class="nav-link" href="../momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a></div></details><details class="nav-group"><summary>This season</summary><div class="nav-drop"><a class="nav-link" href="../season/index.html">Season</a><a class="nav-link" href="../standout/index.html">What makes this team different</a><a class="nav-link" href="../context/index.html">In context</a><a class="nav-link" href="../games/index.html">Game by game</a><a class="nav-link" href="../bench/season/2026/index.html">Bench</a></div></details><details class="nav-group"><summary class="here">All time</summary><div class="nav-drop"><a class="nav-link" href="../universe/index.html">The universe</a><a class="nav-link active" href="index.html">Banners</a><a class="nav-link" href="../matchups/index.html">Matchups</a><a class="nav-link" href="../history/index.html">History</a><a class="nav-link" href="../analyses/index.html">Studies</a><a class="nav-link" href="../bench/subs/index.html">Substitutions and timeouts</a></div></details><details class="nav-group"><summary>About</summary><div class="nav-drop"><a class="nav-link" href="../rotations/index.html">Rotations explained</a><a class="nav-link" href="../coverage/index.html">Coverage</a></div></details></div>
+
+</nav>
+</header>
+<main>
+<style>
+  .rafters { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 26px; }
+  .banner { width: 92px; padding: 12px 6px 22px; text-align: center; color: #fff; background: #D00000; font-weight: 700;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 86%, 0 100%); line-height: 1.15; }
+  .banner small { display: block; font-weight: 600; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; opacity: .9; }
+  .banner b { display: block; font-size: 22px; margin-top: 4px; }
+  .banner.gold { background: #B8860B; width: 120px; } .banner.gold b { font-size: 30px; }
+  .banner.cream { background: #F5F1E7; color: #8A0000; } .banner.dark { background: #222; }
+  .aa-year { display: grid; grid-template-columns: 64px 1fr; gap: 6px 14px; padding: 7px 0; border-bottom: 1px solid var(--rule, #e5dfd4); }
+  .aa-year b { font-size: 18px; } .aa-year span.t { color: var(--ink-2, #555); font-size: 13px; }
+</style>
+<div class="page-hd">
+<div class="eyebrow">Through the 2025 season</div>
+<h1 style="font-family:'Source Serif 4',Georgia,serif;font-size:2.4rem;letter-spacing:-0.02em;line-height:1.08">The banners</h1>
+<p style="font-size:var(--text-base);color:var(--ink-2);max-width:82ch">5 national championships,
+    18 NCAA semifinals, 37 conference championships and 111 AVCA
+    All-America honors won by 55 players. This is the record a program hangs from its rafters, drawn from the published
+    record; it is not a survey of what hangs in the Bob Devaney Sports Center.</p>
+</div>
+<p class="sec-hd">National champions</p>
+<div class="rafters"><div class="banner gold"><small>NCAA Champions</small><b>1995</b></div><div class="banner gold"><small>NCAA Champions</small><b>2000</b></div><div class="banner gold"><small>NCAA Champions</small><b>2006</b></div><div class="banner gold"><small>NCAA Champions</small><b>2015</b></div><div class="banner gold"><small>NCAA Champions</small><b>2017</b></div></div>
+<p class="sec-hd">NCAA runner-up</p>
+<div class="rafters"><div class="banner dark"><small>NCAA Finalist</small><b>1986</b></div><div class="banner dark"><small>NCAA Finalist</small><b>1989</b></div><div class="banner dark"><small>NCAA Finalist</small><b>2005</b></div><div class="banner dark"><small>NCAA Finalist</small><b>2018</b></div><div class="banner dark"><small>NCAA Finalist</small><b>2021</b></div><div class="banner dark"><small>NCAA Finalist</small><b>2023</b></div></div>
+<p class="sec-hd">NCAA semifinals</p>
+<div class="rafters"><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">1986</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">1989</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">1990</b></div><div class="banner gold" style="width:92px"><small>Final Four</small><b style="font-size:22px">1995</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">1996</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">1998</b></div><div class="banner gold" style="width:92px"><small>Final Four</small><b style="font-size:22px">2000</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2001</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2005</b></div><div class="banner gold" style="width:92px"><small>Final Four</small><b style="font-size:22px">2006</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2008</b></div><div class="banner gold" style="width:92px"><small>Final Four</small><b style="font-size:22px">2015</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2016</b></div><div class="banner gold" style="width:92px"><small>Final Four</small><b style="font-size:22px">2017</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2018</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2021</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2023</b></div><div class="banner" style="width:92px"><small>Final Four</small><b style="font-size:22px">2024</b></div></div>
+<p class="sec-hd">Big Eight champions (19)</p>
+<div class="rafters"><div class="banner cream"><small>Big Eight</small><b>1976</b></div><div class="banner cream"><small>Big Eight</small><b>1977</b></div><div class="banner cream"><small>Big Eight</small><b>1978</b></div><div class="banner cream"><small>Big Eight</small><b>1979</b></div><div class="banner cream"><small>Big Eight</small><b>1980</b></div><div class="banner cream"><small>Big Eight</small><b>1981</b></div><div class="banner cream"><small>Big Eight</small><b>1982</b></div><div class="banner cream"><small>Big Eight</small><b>1983</b></div><div class="banner cream"><small>Big Eight</small><b>1984</b></div><div class="banner cream"><small>Big Eight</small><b>1985</b></div><div class="banner cream"><small>Big Eight</small><b>1986</b></div><div class="banner cream"><small>Big Eight</small><b>1987</b></div><div class="banner cream"><small>Big Eight</small><b>1988</b></div><div class="banner cream"><small>Big Eight</small><b>1989</b></div><div class="banner cream"><small>Big Eight</small><b>1990</b></div><div class="banner cream"><small>Big Eight</small><b>1991</b></div><div class="banner cream"><small>Big Eight</small><b>1992</b></div><div class="banner cream"><small>Big Eight</small><b>1994</b></div><div class="banner cream"><small>Big Eight</small><b>1995</b></div></div>
+<p class="sec-hd">Big 12 champions (12)</p>
+<div class="rafters"><div class="banner cream"><small>Big 12</small><b>1996</b></div><div class="banner cream"><small>Big 12</small><b>1998</b></div><div class="banner cream"><small>Big 12</small><b>1999</b></div><div class="banner cream"><small>Big 12</small><b>2000</b></div><div class="banner cream"><small>Big 12</small><b>2001</b></div><div class="banner cream"><small>Big 12</small><b>2002</b></div><div class="banner cream"><small>Big 12</small><b>2004</b></div><div class="banner cream"><small>Big 12</small><b>2005</b></div><div class="banner cream"><small>Big 12</small><b>2006</b></div><div class="banner cream"><small>Big 12</small><b>2007</b></div><div class="banner cream"><small>Big 12</small><b>2008</b></div><div class="banner cream"><small>Big 12</small><b>2010</b></div></div>
+<p class="sec-hd">Big Ten champions (6)</p>
+<div class="rafters"><div class="banner cream"><small>Big Ten</small><b>2011</b></div><div class="banner cream"><small>Big Ten</small><b>2016</b></div><div class="banner cream"><small>Big Ten</small><b>2017</b></div><div class="banner cream"><small>Big Ten</small><b>2023</b></div><div class="banner cream"><small>Big Ten</small><b>2024</b></div><div class="banner cream"><small>Big Ten</small><b>2025</b></div></div>
+<p class="vb-caption">Regular-season conference championships. Nebraska also won the Big Eight tournament 17 times
+  between 1976 and 1995.</p>
+<p class="sec-hd">National players of the year</p>
+<div class="rafters"><div class="banner dark" style="width:150px"><small>AVCA Player of the Year</small><b style="font-size:16px">Allison Weston</b><small>1995</small></div><div class="banner dark" style="width:150px"><small>AVCA Player of the Year</small><b style="font-size:16px">Greichaly Cepero</b><small>2000</small></div><div class="banner dark" style="width:150px"><small>AVCA Player of the Year</small><b style="font-size:16px">Sarah Pavan</b><small>2006</small></div></div>
+<p class="sec-hd">AVCA All-Americans (111)</p>
+<p style="max-width:82ch;color:var(--ink-2)">56 first-team, 42 second-team and 13 third-team honors.
+  Four-time All-Americans: Sarah Pavan (2004 to 2007), Kadie Rolfzen (2013 to 2016), Lexi Rodriguez (2021 to 2024).</p>
+<div class="aa-year"><b>2025</b><div>Andi Jackson <span class="t">first team</span> · Harper Murray <span class="t">first team</span> · Bergen Reilly <span class="t">first team</span> · Rebekah Allick <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2024</b><div>Andi Jackson <span class="t">first team</span> · Lexi Rodriguez <span class="t">first team</span> · Harper Murray <span class="t">second team</span> · Bergen Reilly <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2023</b><div>Merritt Beason <span class="t">first team</span> · Lexi Rodriguez <span class="t">first team</span> · Bergen Reilly <span class="t">second team</span> · Harper Murray <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2022</b><div>Lexi Rodriguez <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2021</b><div>Lexi Rodriguez <span class="t">first team</span> · Kayla Caffey <span class="t">second team</span> · Madi Kubik <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2020</b><div>Lauren Stivrins <span class="t">first team</span> · Nicklin Hames <span class="t">second team</span> · Lexi Sun <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2019</b><div>Lauren Stivrins <span class="t">second team</span> · Lexi Sun <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2018</b><div>Mikaela Foecke <span class="t">first team</span> · Lauren Stivrins <span class="t">first team</span> · Kenzie Maloney <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2017</b><div>Kelly Hunter <span class="t">first team</span> · Annika Albrecht <span class="t">second team</span> · Mikaela Foecke <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2016</b><div>Kadie Rolfzen <span class="t">first team</span> · Justine Wong-Orantes <span class="t">first team</span> · Kelly Hunter <span class="t">second team</span> · Amber Rolfzen <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2015</b><div>Kadie Rolfzen <span class="t">first team</span> · Amber Rolfzen <span class="t">second team</span> · Justine Wong-Orantes <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2014</b><div>Kadie Rolfzen <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2013</b><div>Kelsey Robinson <span class="t">first team</span> · Kadie Rolfzen <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2012</b><div>Lauren Cook <span class="t">first team</span> · Gina Mancuso <span class="t">second team</span> · Hannah Werth <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2011</b><div>Gina Mancuso <span class="t">first team</span></div></div>
+<div class="aa-year"><b>2010</b><div>Brooke Delano <span class="t">first team</span> · Lindsey Licht <span class="t">second team</span> · Hannah Werth <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2009</b><div>Brooke Delano <span class="t">second team</span> · Sydney Anderson <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2008</b><div>Jordan Larson <span class="t">first team</span> · Sydney Anderson <span class="t">second team</span> · Tara Mueller <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2007</b><div>Sarah Pavan <span class="t">first team</span> · Rachel Holloway <span class="t">second team</span> · Christina Houghtelling <span class="t">second team</span> · Tracy Stalls <span class="t">second team</span> · Jordan Larson <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2006</b><div>Jordan Larson <span class="t">first team</span> · Sarah Pavan <span class="t">first team</span> · Tracy Stalls <span class="t">second team</span> · Rachel Holloway <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2005</b><div>Melissa Elmer <span class="t">first team</span> · Christina Houghtelling <span class="t">first team</span> · Sarah Pavan <span class="t">first team</span> · Jennifer Saleaumua <span class="t">third team</span></div></div>
+<div class="aa-year"><b>2004</b><div>Melissa Elmer <span class="t">first team</span> · Sarah Pavan <span class="t">first team</span> · Jennifer Saleaumua <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2003</b><div>Melissa Elmer <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2002</b><div>Greichaly Cepero <span class="t">first team</span> · Amber Holmquist <span class="t">first team</span> · Laura Pilakowski <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2001</b><div>Amber Holmquist <span class="t">first team</span> · Nancy Metcalf <span class="t">first team</span> · Greichaly Cepero <span class="t">second team</span> · Jenny Kropp <span class="t">second team</span></div></div>
+<div class="aa-year"><b>2000</b><div>Greichaly Cepero <span class="t">first team</span> · Laura Pilakowski <span class="t">first team</span> · Amber Holmquist <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1999</b><div>Nancy Metcalf <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1998</b><div>Fiona Nepo <span class="t">first team</span> · Nancy Metcalf <span class="t">first team</span> · Megan Korver <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1997</b><div>Lisa Reitsma <span class="t">second team</span> · Fiona Nepo <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1996</b><div>Lisa Reitsma <span class="t">first team</span> · Fiona Nepo <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1995</b><div>Allison Weston <span class="t">first team</span> · Christy Johnson <span class="t">first team</span> · Lisa Reitsma <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1994</b><div>Allison Weston <span class="t">first team</span> · Christy Johnson <span class="t">first team</span> · Kelly Aspegren <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1993</b><div>Allison Weston <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1992</b><div>Stephanie Thater <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1991</b><div>Stephanie Thater <span class="t">first team</span> · Janet Kruse <span class="t">second team</span> · Cris Hall <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1990</b><div>Janet Kruse <span class="t">first team</span> · Val Novak <span class="t">first team</span> · Stephanie Thater <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1989</b><div>Val Novak <span class="t">first team</span> · Janet Kruse <span class="t">first team</span> · Virginia Stahr <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1988</b><div>Virginia Stahr <span class="t">first team</span> · Lori Endicott <span class="t">first team</span></div></div>
+<div class="aa-year"><b>1987</b><div>Lori Endicott <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1986</b><div>Karen Dahlgren <span class="t">first team</span> · Tisha Delaney <span class="t">second team</span> · Enid Schonewise <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1985</b><div>Annie Adamczak <span class="t">first team</span> · Karen Dahlgren <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1984</b><div>Cathy Noth <span class="t">second team</span></div></div>
+<div class="aa-year"><b>1983</b><div>Cathy Noth <span class="t">first team</span></div></div>
+<p class="vb-caption" style="margin-top:18px">Sources: Nebraska Athletics, 2023 volleyball media guide (AVCA All-Americans 1983 to 2022, year by year with team); Nebraska Athletics (AVCA All-Americans 2023); Nebraska Athletics (AVCA All-Americans 2024); Nebraska Athletics (AVCA All-Americans 2025); Wikipedia, Nebraska Cornhuskers women's volleyball (NCAA finishes and conference championships by year).
+  The All-America list was checked against the totals those sources print: 111 honors,
+  56 first team.</p>
+</main>
+<footer><small>Unofficial and fan-built; not affiliated with the University of Nebraska-Lincoln or Nebraska Athletics. Computed from official box scores and play-by-play; no box score or play-by-play is redistributed here. Built by one fan with help from an AI model (Anthropic's Claude), which wrote much of the code and the prose. The numbers are not written by the model: code computes them from the box scores and play-by-play, and automated checks stop the build if they do not add up. The study write-ups are prose that quotes those numbers as they stood on the date given there.</small></footer>
+<script>
+      /* Tiny table-sort — no dependencies */
+      function sortTable(th) {
+        const tbl = th.closest("table");
+        const col = th.cellIndex;
+        const isNum = th.dataset.type === "num";
+        const wasDesc = th.classList.contains("sorted-desc");
+        tbl
+          .querySelectorAll("thead th")
+          .forEach((t) => t.classList.remove("sorted-asc", "sorted-desc"));
+        const dir = wasDesc ? "asc" : "desc";
+        th.classList.add("sorted-" + dir);
+        const tbody = tbl.querySelector("tbody");
+        const rows = Array.from(tbody.querySelectorAll("tr:not(.totals-row)"));
+        rows.sort((a, b) => {
+          const av =
+            a.cells[col]?.dataset?.val ??
+            a.cells[col]?.textContent?.trim() ??
+            "";
+          const bv =
+            b.cells[col]?.dataset?.val ??
+            b.cells[col]?.textContent?.trim() ??
+            "";
+          const ai = isNum ? parseFloat(av) || 0 : av.toLowerCase();
+          const bi = isNum ? parseFloat(bv) || 0 : bv.toLowerCase();
+          if (dir === "desc") return ai > bi ? -1 : ai < bi ? 1 : 0;
+          return ai < bi ? -1 : ai > bi ? 1 : 0;
+        });
+        rows.forEach((r) => tbody.appendChild(r));
+        const totals = tbody.querySelector(".totals-row");
+        if (totals) tbody.appendChild(totals);
+      }
+      /* Client-side filter for any list marked data-filter="<input id>" */
+      function filterList(input) {
+        const list = document.getElementById(input.dataset.target);
+        if (!list) return;
+        const q = input.value.trim().toLowerCase();
+        for (const row of list.children) {
+          row.hidden = q.length > 0 && !(row.dataset.key || "").includes(q);
+        }
+      }
+    </script>
+</body>
+</html>

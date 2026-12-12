@@ -28,6 +28,11 @@
   .disclaimer { font-size: 14px; color: var(--muted); border-left: 3px solid var(--rule); padding: 4px 0 4px 12px; }
   nav.reports { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 4px; }
   nav.reports a { border: 1px solid var(--rule); background: var(--surface); color: var(--ink); padding: 8px 14px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  nav.featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 22px 0 6px; }
+  nav.featured a { background: #D00000; color: #fff; padding: 16px 18px; text-decoration: none; font-weight: 700; font-size: 20px; }
+  nav.featured a small { display: block; font-weight: 600; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .9; margin-bottom: 4px; }
+  p.menu-group { margin: 18px 0 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #666); font-weight: 700; }
+  nav.reports { margin: 6px 0 4px; }
   nav.reports a:hover { border-color: var(--accent); }
   .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 12px; margin: 22px 0; }
   .stat { background: var(--surface); border: 1px solid var(--rule); padding: 12px 14px; }
@@ -74,9 +79,16 @@
     if they do not add up.</p>
 </header>
 
-<nav class="reports" aria-label="Reports">
-<a href="season/index.html">Season</a><a href="context/index.html">In context</a><a href="games/index.html">Game by game</a><a href="matchups/index.html">Matchups</a><a href="momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a><a href="analyses/index.html">Studies</a><a href="bench/season/2026/index.html">Bench</a><a href="bench/subs/index.html">Substitutions and timeouts</a><a href="rotations/index.html">Rotations explained</a><a href="history/index.html">History</a><a href="coverage/index.html">Coverage</a></nav>
-
+<nav class="featured" aria-label="Featured">
+<a href="playoffs/index.html"><small>The path and the next opponent</small>NCAA tournament</a><a href="universe/index.html"><small>Every match in 3D</small>The universe</a><a href="banners/index.html"><small>Titles and All-Americans</small>Banners</a></nav><p class="menu-group">Latest match</p>
+<nav class="reports" aria-label="Latest match">
+<a href="playoffs/index.html">NCAA tournament</a><a href="highlight/index.html">Match highlight</a><a href="momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a></nav><p class="menu-group">This season</p>
+<nav class="reports" aria-label="This season">
+<a href="season/index.html">Season</a><a href="standout/index.html">What makes this team different</a><a href="context/index.html">In context</a><a href="games/index.html">Game by game</a><a href="bench/season/2026/index.html">Bench</a></nav><p class="menu-group">All time</p>
+<nav class="reports" aria-label="All time">
+<a href="universe/index.html">The universe</a><a href="banners/index.html">Banners</a><a href="matchups/index.html">Matchups</a><a href="history/index.html">History</a><a href="analyses/index.html">Studies</a><a href="bench/subs/index.html">Substitutions and timeouts</a></nav><p class="menu-group">About</p>
+<nav class="reports" aria-label="About">
+<a href="rotations/index.html">Rotations explained</a><a href="coverage/index.html">Coverage</a></nav>
 <h2>2026 so far</h2>
 <div class="stat-row">
   <div class="stat"><b>34&ndash;0</b><span>record through 2026-12-11; 2 more wins in a shortened preseason format do not count</span></div>
@@ -227,7 +239,7 @@ None of 7 possible triggers the record can see (a player's own errors just
 <footer>
   <p>Sources: official box scores and play-by-play published by Nebraska Athletics (huskers.com) and by opponents' athletics
     sites. This page redistributes no box score or play-by-play; it reports numbers computed from them.</p>
-  <p>Built 2026-12-12 from analysis version 5e14ce9. Unofficial and
+  <p>Built 2026-12-12 from analysis version 65d281b. Unofficial and
     not affiliated with the University of Nebraska&ndash;Lincoln, Nebraska Athletics or any school named here.</p>
 </footer>
 </main>
