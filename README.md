@@ -24,4 +24,4 @@ The `data/` folder holds tables this project computed, team figures only, so nob
 them again: every opponent's series record and every meeting's result, set scores, hitting and
 side-out. `data/README.md` says what each column is and where it comes from.
 
-Built 2026-12-12 from 86,587 rallies of 26 seasons (2001-2026).
+Built 2026-12-13 from 86,587 rallies of 26 seasons (2001-2026).
