@@ -12,7 +12,7 @@ meeting, and the current run.
 
 ## nebraska-meetings.csv
 
-One row per meeting (1,839 meetings): date, opponent, site, result, set scores, and where the
+One row per meeting (1,840 meetings): date, opponent, site, result, set scores, and where the
 sources survive, each side's hitting percentage (box scores, 2000 on) and side-out rate (rally logs,
 2001 on). A blank cell means the source for it does not survive. The opponent's side-out is the
 share of Nebraska's serves that Nebraska did not win.
@@ -23,4 +23,4 @@ For every Division I team's own statistics, the open R package ncaavolleyballr p
 statistics site's tables as files, so the NCAA site does not have to be asked again:
 https://github.com/JeffreyRStevens/ncaavolleyballr
 
-Built 2026-12-13.
+Built 2026-12-14.
