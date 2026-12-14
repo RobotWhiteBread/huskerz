@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Thank you, seniors · HuskerStats</title>
+
+
+
+<link href="../assets/tokens.css" rel="stylesheet"/>
+<link href="../assets/app.css" rel="stylesheet"/>
+<link href="../assets/analyses.css" rel="stylesheet"/>
+<script src="../assets/plotly.min.js"></script>
+</head>
+<body>
+<header>
+<div class="masthead-rule"></div>
+<nav>
+<a class="brand" href="../index.html">HuskerStats</a>
+<div class="nav-sections"><style>.nav-group{position:relative}.nav-group summary{cursor:pointer;list-style:none;font-weight:600;padding:6px 2px}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary::after{content:' \25BE';font-size:.8em}.nav-group summary.here{border-bottom:2px solid var(--scarlet,#D00000)}.nav-drop{position:absolute;z-index:30;left:0;top:100%;min-width:230px;background:var(--surface,#fff);border:1px solid var(--rule,#e5dfd4);padding:8px 14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 6px 18px rgba(0,0,0,.12)}.howto{margin:10px 12px 12px;font-size:14px;line-height:1.5;color:#333}.howto summary{font-weight:700;cursor:pointer;padding:6px 0}.howto ul{margin:4px 0 0;padding-left:18px}.howto li{margin:0 0 6px}.match-strip{max-width:calc(100vw - 32px)}.chart-card{max-width:calc(100vw - 32px);overflow:hidden}@media(max-width:820px){[class^='col-'],[class*=' col-']{display:block!important}[class^='col-']>*{min-width:0;margin-bottom:16px}}@media(max-width:640px){.nav-sections{position:relative;gap:2px 14px!important}.nav-group{position:static}.nav-group summary{font-size:14px;padding:4px 0}.nav-drop{left:0;right:0;min-width:0}}</style><details class="nav-group"><summary class="here">Latest match</summary><div class="nav-drop"><a class="nav-link" href="../review/index.html">How the season ended</a><a class="nav-link active" href="index.html">Thank you, seniors</a><a class="nav-link" href="../playoffs/index.html">NCAA tournament</a><a class="nav-link" href="../highlight/index.html">Match highlight</a><a class="nav-link" href="../momentum/2026-12-13_vs_penn-state/index.html">Penn State, rally by rally</a><a class="nav-link" href="../momentum/2026-12-11_vs_texas/index.html">Texas, rally by rally</a></div></details><details class="nav-group"><summary>This season</summary><div class="nav-drop"><a class="nav-link" href="../season/index.html">Season</a><a class="nav-link" href="../standout/index.html">What makes this team different</a><a class="nav-link" href="../context/index.html">In context</a><a class="nav-link" href="../games/index.html">Game by game</a><a class="nav-link" href="../bench/season/2026/index.html">Bench</a></div></details><details class="nav-group"><summary>All time</summary><div class="nav-drop"><a class="nav-link" href="../universe/index.html">The universe</a><a class="nav-link" href="../banners/index.html">Banners</a><a class="nav-link" href="../crowds/index.html">Crowds and television</a><a class="nav-link" href="../matchups/index.html">Matchups</a><a class="nav-link" href="../history/index.html">History</a><a class="nav-link" href="../analyses/index.html">Studies</a><a class="nav-link" href="../bench/subs/index.html">Substitutions and timeouts</a></div></details><details class="nav-group"><summary>About</summary><div class="nav-drop"><a class="nav-link" href="../rotations/index.html">Rotations explained</a><a class="nav-link" href="../coverage/index.html">Coverage</a></div></details></div>
+
+</nav>
+</header>
+<main>
+<style>
+  .sn .lede { font-size: 1.1rem; color: var(--ink-2); max-width: 70ch; line-height: 1.6; }
+  .sn .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 18px 0 30px; }
+  .sn .card { background: #fff; border: 1px solid var(--rule, #e5dfd4); border-top: 5px solid #D00000; padding: 18px 20px; }
+  .sn .card h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.7rem; margin: 0; }
+  .sn .pos { color: #777; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; margin-bottom: 10px; }
+  .sn .card p { line-height: 1.6; }
+  .sn .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0; text-align: center; }
+  .sn .stats b { display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.35rem; }
+  .sn .stats small { color: #777; font-size: .72rem; }
+  .sn .hon { font-size: .88rem; color: #444; margin-top: 6px; }
+  .sn .yrs { display: flex; gap: 6px; align-items: flex-end; height: 60px; margin-top: 10px; }
+  .sn .yrs div { flex: 1; background: #D00000; opacity: .85; position: relative; min-height: 2px; }
+  .sn .yrs span { position: absolute; bottom: -18px; left: 0; right: 0; text-align: center; font-size: .7rem; color: #777; }
+  .sn .letter { background: #faf7f2; border-left: 5px solid #D00000; padding: 18px 24px; max-width: 72ch; margin: 30px 0; }
+  .sn .letter p { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.12rem; line-height: 1.65; }
+  @media (max-width: 480px) { .sn .stats { grid-template-columns: repeat(2, 1fr); } }
+</style>
+<div class="sn">
+<div class="page-hd">
+<div class="eyebrow">The class of 2026</div>
+<h1 style="font-family:'Source Serif 4',Georgia,serif;font-size:2.5rem;letter-spacing:-0.02em;line-height:1.08">Thank you, Bergen, Harper, Andi and Laney</h1>
+<p class="lede">Before the numbers, a thank you. These four came to Lincoln together, stayed together and gave Nebraska volleyball a run that people here will talk about for a very long time.</p>
+</div>
+<div class="fact-grid" style="margin-bottom: var(--sp-8)">
+<div class="fact"><div class="fact-val num">133-7</div><div class="eyebrow">Nebraska from 2023 to 2026</div></div>
+<div class="fact"><div class="fact-val num">4</div><div class="eyebrow">seasons, a Big Ten title in every season</div></div>
+<div class="fact"><div class="fact-val num">15-4</div><div class="eyebrow">in the NCAA tournament</div></div>
+<div class="fact"><div class="fact-val num">8</div><div class="eyebrow">All-America honors among them</div><div class="fact-note">through last season</div></div>
+</div>
+<div class="cards">
+<div class="card">
+<h2>Bergen Reilly</h2>
+<div class="pos">Setter</div>
+<p>She took over this offense as a freshman and never handed it back. Every swing her hitters took went through her hands first, and when the pass drifted off the net she still found the open hitter. She blocked, she dug and she served tough, and most of all she made everyone around her better.</p>
+<div class="stats"><div><b>4,963</b><small>assists</small></div><div><b>1,212</b><small>digs</small></div><div><b>89</b><small>aces</small></div><div><b>138</b><small>blocks</small></div></div>
+<div class="hon">138 matches and 452 sets from 2023 to 2026.
+      All-American: second team 2023, second team 2024, first team 2025.
+      This season: Big Ten Setter of the Year for the fourth straight season, the first player in Big Ten history to win it four times, First-Team All-Big Ten for the fourth straight season, AVCA West Region Player of the Year.</div>
+<div class="yrs" title="assists by season"><div style="height:96%"><span>2023</span></div><div style="height:100%"><span>2024</span></div><div style="height:83%"><span>2025</span></div><div style="height:95%"><span>2026</span></div></div>
+<div class="hon" style="margin-top:22px">Assists each season</div>
+</div>
+<div class="card">
+<h2>Harper Murray</h2>
+<div class="pos">Outside hitter</div>
+<p>When a big point needed a kill, the ball so often went to her, and she wanted it. She carried the attack from the left side, passed in the back row and served with an edge. Lincoln got to watch a complete outside hitter grow up right in front of it.</p>
+<div class="stats"><div><b>1,564</b><small>kills</small></div><div><b>952</b><small>digs</small></div><div><b>140</b><small>aces</small></div><div><b>148</b><small>blocks</small></div></div>
+<div class="hon">138 matches and 457 sets from 2023 to 2026.
+      All-American: third team 2023, second team 2024, first team 2025.
+      This season: First-Team All-Big Ten for the fourth straight season.</div>
+<div class="yrs" title="kills by season"><div style="height:98%"><span>2023</span></div><div style="height:100%"><span>2024</span></div><div style="height:95%"><span>2025</span></div><div style="height:98%"><span>2026</span></div></div>
+<div class="hon" style="margin-top:22px">Kills each season</div>
+</div>
+<div class="card">
+<h2>Andi Jackson</h2>
+<div class="pos">Middle blocker</div>
+<p>She owned the middle of the net. Every opposing hitter had to account for her, and the blocks she put up changed how teams tried to attack Nebraska. She was just as dangerous hitting the quick ball, and she got better every single year she was here.</p>
+<div class="stats"><div><b>1,142</b><small>kills</small></div><div><b>.447</b><small>hitting</small></div><div><b>282</b><small>blocks</small></div><div><b>36</b><small>aces</small></div></div>
+<div class="hon">134 matches and 442 sets from 2023 to 2026.
+      All-American: first team 2024, first team 2025.
+      This season: First-Team All-Big Ten for the third straight season.</div>
+<div class="yrs" title="kills by season"><div style="height:73%"><span>2023</span></div><div style="height:90%"><span>2024</span></div><div style="height:89%"><span>2025</span></div><div style="height:100%"><span>2026</span></div></div>
+<div class="hon" style="margin-top:22px">Kills each season</div>
+</div>
+<div class="card">
+<h2>Laney Choboy</h2>
+<div class="pos">Defensive specialist and libero</div>
+<p>The best defenders make the hard things look ordinary, and she did that every night. She chased down balls that should have hit the floor, settled the passing and gave her hitters one more chance on rallies that looked lost. Her energy in the back row lifted the whole gym.</p>
+<div class="stats"><div><b>942</b><small>digs</small></div><div><b>54</b><small>aces</small></div><div><b>216</b><small>assists</small></div></div>
+<div class="hon">137 matches and 456 sets from 2023 to 2026.
+      
+      </div>
+<div class="yrs" title="digs by season"><div style="height:72%"><span>2023</span></div><div style="height:62%"><span>2024</span></div><div style="height:100%"><span>2025</span></div><div style="height:85%"><span>2026</span></div></div>
+<div class="hon" style="margin-top:22px">Digs each season</div>
+</div>
+</div>
+<p class="lede">The biggest crowd they played in front of: 92,003 people, against Omaha on 2023-08-30.</p>
+<div class="letter"><p>To Bergen, Harper, Andi and Laney: thank you.</p><p>Sunday did not end the way anyone wanted, and it hurts because of how much you made us care. But one night does not get to define what you built. You won a Big Ten title in every season you were here. You played in front of the biggest crowds this sport has ever seen and made every one of them feel like home.</p><p>You won with joy, you lost with grace, and you showed a lot of kids across this state what it looks like to give everything you have to a team. Whatever comes next for each of you, Nebraska will be cheering.</p><p>Go Big Red, and thank you for everything.</p></div>
+<p style="color:#777;font-size:.85rem">Numbers are from the official box scores on this site, counting matches toward Nebraska's record.
+  Honors beyond the All-America list come from <a href="https://www.wowt.com/2026/11/04/match-time-set-nebraska-senior-night-volleyball-match-against-iowa/">KOLN</a> (the four seniors honored on senior night); <a href="https://www.wowt.com/2026/11/15/historic-senior-class-guides-huskers-past-iowa/">KOLN</a> (a conference championship in each of their four seasons); <a href="https://huskers.com/news/2026/11/19/huskers-land-big-ten-record-six-first-team-selections">Nebraska Athletics</a> (2026 All-Big Ten first team); <a href="https://huskers.com/news/2026/12/08/reilly-huskers-haul-in-all-region-honors">Nebraska Athletics</a> (AVCA West Region Player of the Year and Big Ten Setter of the Year).
+  <a href="../review/index.html">How the season ended</a> · <a href="../banners/index.html">Banners</a></p>
+</div>
+</main>
+<footer><small>Unofficial and fan-built; not affiliated with the University of Nebraska-Lincoln or Nebraska Athletics. Computed from official box scores and play-by-play; no box score or play-by-play is redistributed here. Built by one fan with help from an AI model (Anthropic's Claude), which wrote much of the code and the prose. The numbers are not written by the model: code computes them from the box scores and play-by-play, and automated checks stop the build if they do not add up. The study write-ups are prose that quotes those numbers as they stood on the date given there.</small></footer>
+<script>
+      /* Tiny table-sort — no dependencies */
+      function sortTable(th) {
+        const tbl = th.closest("table");
+        const col = th.cellIndex;
+        const isNum = th.dataset.type === "num";
+        const wasDesc = th.classList.contains("sorted-desc");
+        tbl
+          .querySelectorAll("thead th")
+          .forEach((t) => t.classList.remove("sorted-asc", "sorted-desc"));
+        const dir = wasDesc ? "asc" : "desc";
+        th.classList.add("sorted-" + dir);
+        const tbody = tbl.querySelector("tbody");
+        const rows = Array.from(tbody.querySelectorAll("tr:not(.totals-row)"));
+        rows.sort((a, b) => {
+          const av =
+            a.cells[col]?.dataset?.val ??
+            a.cells[col]?.textContent?.trim() ??
+            "";
+          const bv =
+            b.cells[col]?.dataset?.val ??
+            b.cells[col]?.textContent?.trim() ??
+            "";
+          const ai = isNum ? parseFloat(av) || 0 : av.toLowerCase();
+          const bi = isNum ? parseFloat(bv) || 0 : bv.toLowerCase();
+          if (dir === "desc") return ai > bi ? -1 : ai < bi ? 1 : 0;
+          return ai < bi ? -1 : ai > bi ? 1 : 0;
+        });
+        rows.forEach((r) => tbody.appendChild(r));
+        const totals = tbody.querySelector(".totals-row");
+        if (totals) tbody.appendChild(totals);
+      }
+      /* Client-side filter for any list marked data-filter="<input id>" */
+      function filterList(input) {
+        const list = document.getElementById(input.dataset.target);
+        if (!list) return;
+        const q = input.value.trim().toLowerCase();
+        for (const row of list.children) {
+          row.hidden = q.length > 0 && !(row.dataset.key || "").includes(q);
+        }
+      }
+    </script>
+</body>
+</html>
