@@ -1,0 +1,68 @@
+/* Styles for the season review, seniors and twins pages (moved out of their templates). */
+/* ---- Season review ---- */
+  .rv p.intro { font-size: var(--text-base); color: var(--ink-2); max-width: 78ch; }
+  .rv .read { background: #faf7f2; border-left: 4px solid #D00000; padding: 10px 14px; margin: 8px 0 22px; max-width: 78ch; }
+  .rv .read b { display: block; margin-bottom: 4px; }
+  .rv section { margin-bottom: 34px; }
+  .rv h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.6rem; margin: 6px 0 8px; }
+  .rv .bar { display: inline-block; height: 10px; background: #D00000; vertical-align: middle; margin-right: 6px; }
+
+/* ---- Thank you, seniors ---- */
+  .sn .intro { font-size: 1.1rem; color: var(--ink-2); max-width: 70ch; line-height: 1.6; }
+  .sn .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 18px 0 30px; }
+  @media (max-width: 760px) { .sn .cards { grid-template-columns: 1fr; } }
+  .sn .card { background: #fff; border: 1px solid var(--rule, #e5dfd4); border-top: 5px solid #D00000; padding: 18px 20px; }
+  .sn .card h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.7rem; margin: 0; }
+  .sn .pos { color: #777; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; margin-bottom: 10px; }
+  .sn .card p { line-height: 1.6; }
+  .sn .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0; text-align: center; }
+  .sn .stats b { display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.35rem; }
+  .sn .stats small { color: #777; font-size: .72rem; }
+  .sn .hon { font-size: .88rem; color: #444; margin-top: 6px; }
+  .sn .yrs { display: flex; gap: 6px; align-items: flex-end; height: 60px; margin-top: 10px; }
+  .sn .yrs div { flex: 1; background: #D00000; opacity: .85; position: relative; min-height: 2px; }
+  .sn .yrs span { position: absolute; bottom: -18px; left: 0; right: 0; text-align: center; font-size: .7rem; color: #777; }
+  .sn .letter { background: #faf7f2; border-left: 5px solid #D00000; padding: 18px 24px; max-width: 72ch; margin: 30px 0; }
+  .sn .letter p { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.12rem; line-height: 1.65; }
+  @media (max-width: 480px) { .sn .stats { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---- Statistical twins ---- */
+  .tw .intro { font-size: 1.02rem; line-height: 1.6; color: var(--ink-2); max-width: 78ch; margin: 6px 0 14px; }
+  .tw .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 14px 0 20px; }
+  .tw select { font-size: 1rem; padding: 6px 8px; max-width: 100%; }
+  .tw label { font-size: .92rem; }
+  .tw .who { background: #fff; border: 1px solid var(--rule, #e5dfd4); border-top: 5px solid #D00000; padding: 16px 18px; margin-bottom: 18px; }
+  .tw .who h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.8rem; margin: 0; }
+  .tw .meta { color: #666; font-size: .92rem; margin: 4px 0 10px; }
+  .tw .twins { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .tw .twin { background: #fff; border: 1px solid var(--rule, #e5dfd4); padding: 14px 16px; }
+  .tw .twin h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.3rem; margin: 0; }
+  .tw .sim { float: right; font-weight: 700; font-size: 1.3rem; color: #D00000; }
+  .tw .bars { margin-top: 10px; font-size: .8rem; }
+  .tw .bar-row { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px; align-items: center; margin: 3px 0; }
+  .tw .bar-pair { position: relative; height: 14px; background: #f2eee7; }
+  .tw .bar-pair i { position: absolute; left: 0; height: 6px; }
+  .tw .bar-pair i.a { top: 0; background: #D00000; } .tw .bar-pair i.b { bottom: 0; background: #555; }
+  .tw .key { font-size: .8rem; color: #666; margin: 6px 0 0; }
+  .tw .key b { display: inline-block; width: 12px; height: 6px; margin: 0 4px 1px 10px; vertical-align: middle; }
+  .tw .read { background: #faf7f2; border-left: 4px solid #D00000; padding: 10px 14px; margin: 22px 0; max-width: 80ch; }
+  .tw .read b { display: block; margin-bottom: 4px; }
+  .tw .none { color: #777; font-style: italic; }
+  .tw .tw-h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.35rem; margin: 22px 0 4px; }
+  .tw .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 8px; margin-top: 14px; }
+  @media (max-width: 560px) { .tw .tiles { grid-template-columns: 1fr 1fr; } .tw .controls label { flex: 1 1 45%; } }
+  .tw .tile { background: #faf7f2; padding: 10px 12px; border-left: 4px solid #D00000; }
+  .tw .tile b { display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.45rem; line-height: 1.1; }
+  .tw .tile .lab { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: #555; }
+  .tw .tile .cnt { font-size: .86rem; color: #333; }
+  .tw .tile .rk { font-size: .78rem; color: #8a1c1c; margin-top: 4px; line-height: 1.35; }
+  .tw .tw-cmp td, .tw .tw-cmp th { text-align: center; white-space: nowrap; }
+  .tw .tw-cmp td:first-child, .tw .tw-cmp th:first-child { text-align: left; }
+  .tw .tw-cmp td small { display: block; color: #666; font-size: .78rem; }
+  .tw .tw-cmp td.near { background: #e6f3ea; }
+  .tw .tw-cmp td.me { background: #fbe9e6; font-weight: 700; }
+  .tw .match { font-size: .86rem; margin-top: 8px; }
+  .tw .tw-sec { margin: 48px 0 10px; }
+  .tw .tw-sec .chart-card { margin: 10px 0 14px; }
+  .tw .uni td { vertical-align: top; } .tw .uni td.why { min-width: 16em; } .tw .nowrap { white-space: nowrap; }
+  .tw .tw-sec h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.7rem; margin: 0 0 6px; }
