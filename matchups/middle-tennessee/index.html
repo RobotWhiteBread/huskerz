@@ -137,5 +137,53 @@
         }
       }
     </script>
+<script>
+    /* Every chart carries a title: the heading the page puts over it, unless the chart already has one. */
+    (function () {
+      var HEADS = 'h2, h3, .sec-hd, .chart-card-hd';
+      function heading(gd) {
+        if (gd.dataset && gd.dataset.chartTitle) return gd.dataset.chartTitle;
+        var el = gd;
+        for (var up = 0; up < 8 && el; up++) {
+          var sib = el.previousElementSibling;
+          while (sib) {
+            if (sib.matches && sib.matches(HEADS)) return sib.textContent;
+            var inner = sib.querySelectorAll ? sib.querySelectorAll(HEADS) : [];
+            if (inner.length) return inner[inner.length - 1].textContent;
+            sib = sib.previousElementSibling;
+          }
+          el = el.parentElement;
+        }
+        return '';
+      }
+      function title(gd) {
+        if (!window.Plotly || !gd.layout || gd.dataset.titled) return;
+        gd.dataset.titled = '1';
+        var has = gd.layout.title && (gd.layout.title.text || typeof gd.layout.title === 'string');
+        if (has) return;
+        var t = heading(gd).replace(/\s+/g, ' ').trim();
+        if (!t) return;
+        var L = gd.layout, top = (L.margin && L.margin.t) || 0, need = 46, upd = {};
+        /* a legend laid across the top goes just under the title, not over it */
+        var lg = L.legend || {}, legendOn = L.showlegend !== false && (gd.data || []).filter(function (d) { return d.showlegend !== false && d.name; }).length > 1;
+        if (legendOn && lg.orientation === 'h' && (lg.y === undefined || lg.y >= 1)) {
+          upd['legend.y'] = 1.02; upd['legend.yanchor'] = 'bottom'; upd['legend.x'] = 0; upd['legend.xanchor'] = 'left'; need = 84;
+        }
+        /* buttons above the plot keep their row; the title sits above them */
+        if ((L.updatemenus || []).some(function (m) { return (m.y || 0) >= 1; })) need = Math.max(need, 96);
+        upd['title.text'] = '<b>' + t.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</b>';
+        upd['title.x'] = 0.01; upd['title.xanchor'] = 'left'; upd['title.y'] = 0.99; upd['title.yanchor'] = 'top';
+        upd['title.font.size'] = 14; upd['margin.t'] = Math.max(top, need);
+        Plotly.relayout(gd, upd);
+      }
+      function all() { document.querySelectorAll('.js-plotly-plot').forEach(title); }
+      /* legends and labels are measured before the web font arrives; measure again once it has */
+      function refit() { if (window.Plotly) document.querySelectorAll('.js-plotly-plot').forEach(function (g) { Plotly.Plots.resize(g); }); }
+      window.addEventListener('load', function () {
+        all(); setTimeout(all, 600);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(refit, 50); });
+      });
+    })();
+    </script>
 </body>
 </html>
