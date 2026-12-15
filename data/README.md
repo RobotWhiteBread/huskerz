@@ -23,4 +23,4 @@ For every Division I team's own statistics, the open R package ncaavolleyballr p
 statistics site's tables as files, so the NCAA site does not have to be asked again:
 https://github.com/JeffreyRStevens/ncaavolleyballr
 
-Built 2026-12-14.
+Built 2026-12-15.
